@@ -1,0 +1,63 @@
+name: BagelRTP-Paper
+main: dev.bagel.bagelrtp.paper.BagelRtpPaperPlugin
+version: ${version}
+api-version: "1.21"
+author: Bagel
+description: Paper backend RTP plugin for BagelRTP.
+commands:
+  rtp:
+    description: Open the BagelRTP menu or RTP to a configured server.
+    usage: /rtp [server|reload|info]
+    aliases: [wild, randomtp]
+permissions:
+  bagelrtp.use:
+    description: Allows opening and using RTP.
+    default: true
+  bagelrtp.reload:
+    description: Allows reloading BagelRTP.
+    default: op
+  bagelrtp.info:
+    description: Allows viewing BagelRTP status.
+    default: true
+  bagelrtp.bypass.cooldown:
+    description: Bypass RTP cooldowns.
+    default: op
+  bagelrtp.bypass.warmup:
+    description: Bypass RTP warmups.
+    default: op
+  bagelrtp.category.overworld:
+    description: Allows overworld RTP category.
+    default: true
+  bagelrtp.category.nether:
+    description: Allows nether RTP category.
+    default: true
+  bagelrtp.category.end:
+    description: Allows end RTP category.
+    default: true
+  bagelrtp.server.*:
+    description: Allows all RTP servers.
+    default: op
+  bagelrtp.server.overworld:
+    description: Allows RTP to overworld.
+    default: true
+  bagelrtp.server.overworld1:
+    description: Allows RTP to overworld1.
+    default: true
+  bagelrtp.server.overworld2:
+    description: Allows RTP to overworld2.
+    default: true
+  bagelrtp.server.overworld3:
+    description: Allows RTP to overworld3.
+    default: true
+  bagelrtp.server.nether:
+    description: Allows RTP to nether.
+    default: true
+  bagelrtp.server.nether1:
+    description: Allows RTP to nether1.
+    default: true
+  bagelrtp.server.end:
+    description: Allows RTP to end.
+    default: true
+  bagelrtp.server.end1:
+    description: Allows RTP to end1.
+    default: true

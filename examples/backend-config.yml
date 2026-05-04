@@ -1,0 +1,117 @@
+# Copy this to plugins/BagelRTP-Paper/config.yml or plugins/BagelRTP-Folia/config.yml.
+server-id: overworld
+debug: false
+pending-timeout-seconds: 60
+
+gui:
+  main-title: "RANDOM TELEPORT"
+  category-title: "%category% RTP"
+  confirm-title: "Confirm RTP"
+  main-size: 27
+  category-size: 27
+  filler-item: GRAY_STAINED_GLASS_PANE
+  back-button-item: ARROW
+  close-button-item: BARRIER
+  previous-page-item: SPECTRAL_ARROW
+  next-page-item: TIPPED_ARROW
+  confirm-item: LIME_WOOL
+  cancel-item: RED_WOOL
+  disabled-item: GRAY_DYE
+  default-server-item: ENDER_PEARL
+  show-offline-servers: true
+  hide-unavailable-servers: false
+  confirmation-enabled: false
+  refresh-status-on-open: true
+
+permissions:
+  require-category-permission: true
+  require-server-permission: true
+  hide-no-permission-categories: false
+  hide-no-permission-servers: false
+
+categories:
+  overworld:
+    display-name: "&aOverworld"
+    icon: GRASS_BLOCK
+    description:
+      - "&7Teleport to a random location"
+      - "&7in one of the overworld servers"
+    servers: [overworld, overworld1, overworld2, overworld3]
+  nether:
+    display-name: "&cNether"
+    icon: NETHERRACK
+    description:
+      - "&7Teleport to a random location"
+      - "&7in one of the nether servers"
+    servers: [nether, nether1]
+  end:
+    display-name: "&eThe End"
+    icon: END_STONE
+    description:
+      - "&7Teleport to a random location"
+      - "&7in one of the end servers"
+    servers: [end, end1]
+
+servers:
+  overworld:
+    display-name: "&aOverworld"
+    icon: GRASS_BLOCK
+    world: world
+    min-radius: 500
+    max-radius: 5000
+  overworld1:
+    display-name: "&aOverworld 1"
+    icon: GRASS_BLOCK
+    world: world
+  overworld2:
+    display-name: "&aOverworld 2"
+    icon: GRASS_BLOCK
+    world: world
+  overworld3:
+    display-name: "&aOverworld 3"
+    icon: GRASS_BLOCK
+    world: world
+  nether:
+    display-name: "&cNether"
+    icon: NETHERRACK
+    world: world_nether
+    min-radius: 250
+    max-radius: 3000
+  nether1:
+    display-name: "&cNether 1"
+    icon: NETHERRACK
+    world: world_nether
+  end:
+    display-name: "&eThe End"
+    icon: END_STONE
+    world: world_the_end
+    min-radius: 250
+    max-radius: 3000
+  end1:
+    display-name: "&eThe End 1"
+    icon: END_STONE
+    world: world_the_end
+
+rtp:
+  cooldown-seconds: 300
+  warmup-seconds: 5
+  cancel-warmup-on-move: true
+  cancel-warmup-on-damage: true
+  default-world: world
+  min-radius: 500
+  max-radius: 5000
+  max-attempts: 64
+  respect-world-border: true
+  allow-water: false
+  biome-blacklist: []
+  unsafe-materials: [LAVA, FIRE, SOUL_FIRE, CACTUS, MAGMA_BLOCK, CAMPFIRE, SOUL_CAMPFIRE, SWEET_BERRY_BUSH, POWDER_SNOW]
+  worlds:
+    world:
+      min-radius: 500
+      max-radius: 5000
+    world_nether:
+      min-radius: 250
+      max-radius: 3000
+    world_the_end:
+      min-radius: 250
+      max-radius: 3000

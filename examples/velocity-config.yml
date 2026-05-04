@@ -1,0 +1,16 @@
+# Copy this to plugins/bagelrtp/config.yml on the Velocity proxy.
+debug: false
+pending-timeout-seconds: 60
+
+permissions:
+  # Keep this enabled on production networks and grant bagelrtp.server.<server>
+  # through your proxy permission system.
+  require-server-permission: true
+
+messages:
+  prefix: "&6&lBagelRTP &8» &r"
+  unknown-server: "&cUnknown RTP server: &f%server%&c."
+  server-denied: "&cYou do not have permission to use that server."
+  cross-server-start: "&7Sending you to &f%server%&7..."
+  proxy-unavailable: "&cThe proxy did not accept the RTP request."
+  teleport-failed: "&cTeleport failed. Try again later."
